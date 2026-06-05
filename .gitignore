@@ -1,0 +1,71 @@
+# ═══════════════════════════════════════════════════════════════
+# Java / Maven
+# ═══════════════════════════════════════════════════════════════
+.agents
+.claude/
+target/
+build/
+dist/
+*.jar
+*.jar.asc
+*.war
+*.ear
+*.zip
+*.class
+*.log
+*.classpath
+dependency-reduced-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# ═══════════════════════════════════════════════════════════════
+# IDE / Editor
+# ═══════════════════════════════════════════════════════════════
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.vscode-settings
+.project
+.classpath
+.settings/
+.factorypath
+*.swp
+*~
+.env
+.env.local
+
+# ═══════════════════════════════════════════════════════════════
+# OS
+# ═══════════════════════════════════════════════════════════════
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.directory
+.AppleDouble
+.LSOverride
+
+# ═══════════════════════════════════════════════════════════════
+# Build Tools
+# ═══════════════════════════════════════════════════════════════
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ═══════════════════════════════════════════════════════════════
+# Node (if used)
+# ═══════════════════════════════════════════════════════════════
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ═══════════════════════════════════════════════════════════════
+# Testing & Coverage
+# ═══════════════════════════════════════════════════════════════
+*.exec
+coverage/
+.coverage
